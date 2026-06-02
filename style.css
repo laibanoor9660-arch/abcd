@@ -3,3 +3,8 @@ h1{
     background-color: aliceblue;
     color: aliceblue;
 }
+p{
+    font-size: 10px;
+    color: black;
+    background-color: gree;
+}
